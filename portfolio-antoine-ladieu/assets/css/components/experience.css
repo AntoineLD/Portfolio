@@ -1,0 +1,51 @@
+#experience { min-height: auto; padding-bottom: 8rem; }
+
+.exp-timeline {
+  position: relative; margin-top: 4rem; padding-left: 2rem;
+}
+.exp-timeline::before {
+  content: '';
+  position: absolute; left: 0; top: 0; bottom: 0; width: 1px;
+  background: linear-gradient(to bottom, transparent, var(--accent), var(--accent2), transparent);
+}
+
+.exp-item { position: relative; padding: 0 0 4rem 3rem; }
+
+.exp-dot {
+  position: absolute; left: -2rem; top: .4rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 20px var(--accent);
+  transform: translateX(50%);
+}
+.exp-dot::before {
+  content: '';
+  position: absolute; inset: -6px; border-radius: 50%;
+  border: 1px solid rgba(0,194,255,0.3);
+  animation: dotPulse 2.5s ease-in-out infinite;
+}
+
+.exp-date {
+  font-family: var(--font-mono); font-size: .72rem;
+  color: var(--accent); letter-spacing: .12em;
+  text-transform: uppercase; margin-bottom: .6rem;
+}
+
+.exp-card { padding: 2rem 2.2rem; }
+
+.exp-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; flex-wrap: wrap;
+  gap: 1rem; margin-bottom: 1rem;
+}
+.exp-title  { font-size: 1.2rem; font-weight: 700; }
+.exp-company {
+  font-family: var(--font-mono); font-size: .78rem;
+  color: var(--accent); letter-spacing: .08em;
+  padding: .3rem .9rem;
+  background: rgba(0,194,255,0.08);
+  border: 1px solid rgba(0,194,255,0.2);
+  border-radius: 100px;
+}
+
+.exp-body { color: var(--muted); font-size: .92rem; line-height: 1.8; }
+.exp-tags  { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }

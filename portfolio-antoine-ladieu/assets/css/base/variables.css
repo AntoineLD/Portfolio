@@ -1,0 +1,28 @@
+:root {
+  /* Colors */
+  --bg:           #04080f;
+  --glass:        rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-hover:  rgba(255, 255, 255, 0.08);
+  --accent:       #00c2ff;
+  --accent2:      #0066ff;
+  --accent3:      #00ffc2;
+  --text:         #e8f0fe;
+  --muted:        rgba(232, 240, 254, 0.45);
+  --glow:         rgba(0, 194, 255, 0.18);
+
+  /* Fonts */
+  --font-display: 'Syne', sans-serif;
+  --font-mono:    'JetBrains Mono', monospace;
+
+  /* Spacing */
+  --section-pad-x: clamp(1.5rem, 8vw, 10rem);
+  --section-pad-y: 7rem;
+}
+
+@media (min-width: 3440px) {
+  :root {
+    --section-pad-x: clamp(5rem, 12vw, 20rem);
+    --section-pad-y: 10rem;
+  }
+}
